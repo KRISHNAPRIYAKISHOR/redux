@@ -1,0 +1,3 @@
+an actiom from componenet hook will return a fuction that is capable for an action argument called function
+action with argument : dispch function(action-name())
+action without argument :disptch function (action-name(arg1......))
